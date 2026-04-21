@@ -34,15 +34,14 @@ describe('Number comparisons', () => {
 describe("learning common matchers", () => {
     test("null checks", () => {
       const n = null;
-      expect(n).toBeUndefined();
-      expect(n).toBeFalsy();
       expect(n).toBeNull();
-      expect(n).toBeNullable();
+      expect(n).toBeFalsy();
     });
 })
 
 describe("learning common matchers", () => {
     test("endpoint data has expected fields", () => {
+        const fetchData = ObjData;
         expect(fetchData).toMatchObject({
             name: expect.any(String),
             age: expect.any(Number),

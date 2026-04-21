@@ -3,7 +3,7 @@ import { add, subtract, multiply, divide } from './mathOperations';
 
 describe('mathOperations', () => {
   describe('add', () => {
-    test('should add two positive numbers', {tags: ['frontend']}, () => {
+    test('should add two positive numbers', () => {
       expect(add(2, 3)).toBe(5);
     });
 
@@ -21,7 +21,7 @@ describe('mathOperations', () => {
   });
 
   describe('subtract', () => {
-    test('should subtract two positive numbers', {tags: ['backend']}, () => {
+    test('should subtract two positive numbers', () => {
       expect(subtract(5, 3)).toBe(2);
     });
 
@@ -73,7 +73,7 @@ describe('mathOperations', () => {
       expect(divide(5, 2)).toBe(2.5);
     });
 
-    test('should throw error when dividing by zero', { tags: ['db'] }, () => {
+    test('should throw error when dividing by zero', () => {
       expect(() => divide(5, 0)).toThrow('Division by zero');
     });
   });
