@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { CounterProps } from './ICounter';
 import { Buttons } from './Buttons';
+import { getNumber } from '../mocks/mocks';
 
 const dataTestId: string = 'Counter';
 const Counter = ({ initialCount = 0 }: CounterProps) => {
